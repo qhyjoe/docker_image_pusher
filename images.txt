@@ -1,8 +1,8 @@
 #nvcr.io/nvidia/k8s-device-plugin:v0.18.2
 #vllm/vllm-openai:gptoss
-vllm/vllm-openai:qwen4
+#vllm/vllm-openai:qwen4
 #alpine/openclaw:2026.3.11
-#lmsysorg/sglang:v0.5.12
+lmsysorg/sglang:v1.0.0
 #ubuntu:24.04
 #--platform=linux/arm64 arm64v8/debian:bookworm-slim
 #nvidia/cuda:12.9.0-base-ubuntu22.04
